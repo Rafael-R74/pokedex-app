@@ -20,11 +20,16 @@ body {
 .pokedex-header {
     background-color: #ef5350;
     color: white;
-    padding: 30px 0;
+    padding: 20px 0;
     box-shadow: 0 4px 15px rgba(0,0,0,0.15);
     position: sticky;
     top: 0;
     z-index: 100;
+    transition: transform 0.3s ease-in-out;
+}
+
+.pokedex-header.hide-up {
+    transform: translateY(-100%);
 }
 
 .pokedex-header .logo {
@@ -53,7 +58,7 @@ body {
 
 .search-container input {
     width: 100%;
-    padding: 16px 30px;
+    padding: 12px 25px;
     border-radius: 40px;
     border: none;
     outline: none;
@@ -170,6 +175,8 @@ body {
     background-color: rgba(0,0,0,0.2);
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
     letter-spacing: 1px;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.4);
+    border: 1px solid #111;
 }
 
 /* Controls */
